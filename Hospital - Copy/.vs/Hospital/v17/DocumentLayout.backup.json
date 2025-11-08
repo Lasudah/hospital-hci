@@ -1,0 +1,273 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\chris\\OneDrive - University of Salford\\HCI\\Medical app\\Hospital - Copy\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{9A974564-07FE-4499-A682-913285E6E8D4}|Hospital\\Hospital.csproj|c:\\users\\chris\\onedrive - university of salford\\hci\\medical app\\hospital - copy\\hospital\\form10.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9A974564-07FE-4499-A682-913285E6E8D4}|Hospital\\Hospital.csproj|solutionrelative:hospital\\form10.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A974564-07FE-4499-A682-913285E6E8D4}|Hospital\\Hospital.csproj|C:\\Users\\chris\\OneDrive - University of Salford\\HCI\\Medical app\\Hospital - Copy\\hospital\\form2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{9A974564-07FE-4499-A682-913285E6E8D4}|Hospital\\Hospital.csproj|solutionrelative:hospital\\form2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A974564-07FE-4499-A682-913285E6E8D4}|Hospital\\Hospital.csproj|c:\\users\\chris\\onedrive - university of salford\\hci\\medical app\\hospital - copy\\hospital\\form5.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{9A974564-07FE-4499-A682-913285E6E8D4}|Hospital\\Hospital.csproj|solutionrelative:hospital\\form5.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A974564-07FE-4499-A682-913285E6E8D4}|Hospital\\Hospital.csproj|c:\\users\\chris\\onedrive - university of salford\\hci\\medical app\\hospital - copy\\hospital\\form5.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9A974564-07FE-4499-A682-913285E6E8D4}|Hospital\\Hospital.csproj|solutionrelative:hospital\\form5.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A974564-07FE-4499-A682-913285E6E8D4}|Hospital\\Hospital.csproj|C:\\Users\\chris\\OneDrive - University of Salford\\HCI\\Medical app\\Hospital - Copy\\hospital\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{9A974564-07FE-4499-A682-913285E6E8D4}|Hospital\\Hospital.csproj|solutionrelative:hospital\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A974564-07FE-4499-A682-913285E6E8D4}|Hospital\\Hospital.csproj|c:\\users\\chris\\onedrive - university of salford\\hci\\medical app\\hospital - copy\\hospital\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9A974564-07FE-4499-A682-913285E6E8D4}|Hospital\\Hospital.csproj|solutionrelative:hospital\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A974564-07FE-4499-A682-913285E6E8D4}|Hospital\\Hospital.csproj|c:\\users\\chris\\onedrive - university of salford\\hci\\medical app\\hospital - copy\\hospital\\form3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9A974564-07FE-4499-A682-913285E6E8D4}|Hospital\\Hospital.csproj|solutionrelative:hospital\\form3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A974564-07FE-4499-A682-913285E6E8D4}|Hospital\\Hospital.csproj|C:\\Users\\chris\\OneDrive - University of Salford\\HCI\\Medical app\\Hospital - Copy\\hospital\\form3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{9A974564-07FE-4499-A682-913285E6E8D4}|Hospital\\Hospital.csproj|solutionrelative:hospital\\form3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A974564-07FE-4499-A682-913285E6E8D4}|Hospital\\Hospital.csproj|C:\\Users\\chris\\OneDrive - University of Salford\\HCI\\Medical app\\Hospital - Copy\\hospital\\form4.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{9A974564-07FE-4499-A682-913285E6E8D4}|Hospital\\Hospital.csproj|solutionrelative:hospital\\form4.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A974564-07FE-4499-A682-913285E6E8D4}|Hospital\\Hospital.csproj|c:\\users\\chris\\onedrive - university of salford\\hci\\medical app\\hospital - copy\\hospital\\form6.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9A974564-07FE-4499-A682-913285E6E8D4}|Hospital\\Hospital.csproj|solutionrelative:hospital\\form6.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A974564-07FE-4499-A682-913285E6E8D4}|Hospital\\Hospital.csproj|c:\\users\\chris\\onedrive - university of salford\\hci\\medical app\\hospital - copy\\hospital\\keyboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9A974564-07FE-4499-A682-913285E6E8D4}|Hospital\\Hospital.csproj|solutionrelative:hospital\\keyboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A974564-07FE-4499-A682-913285E6E8D4}|Hospital\\Hospital.csproj|C:\\Users\\chris\\OneDrive - University of Salford\\HCI\\Medical app\\Hospital - Copy\\hospital\\keyboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{9A974564-07FE-4499-A682-913285E6E8D4}|Hospital\\Hospital.csproj|solutionrelative:hospital\\keyboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A974564-07FE-4499-A682-913285E6E8D4}|Hospital\\Hospital.csproj|c:\\users\\chris\\onedrive - university of salford\\hci\\medical app\\hospital - copy\\hospital\\form2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9A974564-07FE-4499-A682-913285E6E8D4}|Hospital\\Hospital.csproj|solutionrelative:hospital\\form2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A974564-07FE-4499-A682-913285E6E8D4}|Hospital\\Hospital.csproj|C:\\Users\\chris\\OneDrive - University of Salford\\HCI\\Medical app\\Hospital - Copy\\hospital\\form6.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{9A974564-07FE-4499-A682-913285E6E8D4}|Hospital\\Hospital.csproj|solutionrelative:hospital\\form6.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A974564-07FE-4499-A682-913285E6E8D4}|Hospital\\Hospital.csproj|c:\\users\\chris\\onedrive - university of salford\\hci\\medical app\\hospital - copy\\hospital\\hospital.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{9A974564-07FE-4499-A682-913285E6E8D4}|Hospital\\Hospital.csproj|solutionrelative:hospital\\hospital.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A974564-07FE-4499-A682-913285E6E8D4}|Hospital\\Hospital.csproj|c:\\users\\chris\\onedrive - university of salford\\hci\\medical app\\hospital - copy\\hospital\\form4.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9A974564-07FE-4499-A682-913285E6E8D4}|Hospital\\Hospital.csproj|solutionrelative:hospital\\form4.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form10.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\chris\\OneDrive - University of Salford\\HCI\\Medical app\\Hospital - Copy\\Hospital\\Form10.Designer.cs",
+              "RelativeDocumentMoniker": "Hospital\\Form10.Designer.cs",
+              "ToolTip": "C:\\Users\\chris\\OneDrive - University of Salford\\HCI\\Medical app\\Hospital - Copy\\Hospital\\Form10.Designer.cs",
+              "RelativeToolTip": "Hospital\\Form10.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAG4AAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-23T15:33:38.317Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "keyboard.cs",
+              "DocumentMoniker": "C:\\Users\\chris\\OneDrive - University of Salford\\HCI\\Medical app\\Hospital - Copy\\Hospital\\keyboard.cs",
+              "RelativeDocumentMoniker": "Hospital\\keyboard.cs",
+              "ToolTip": "C:\\Users\\chris\\OneDrive - University of Salford\\HCI\\Medical app\\Hospital - Copy\\Hospital\\keyboard.cs",
+              "RelativeToolTip": "Hospital\\keyboard.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAASwB4AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-17T22:28:06.749Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "keyboard.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\chris\\OneDrive - University of Salford\\HCI\\Medical app\\Hospital - Copy\\Hospital\\keyboard.cs",
+              "RelativeDocumentMoniker": "Hospital\\keyboard.cs",
+              "ToolTip": "C:\\Users\\chris\\OneDrive - University of Salford\\HCI\\Medical app\\Hospital - Copy\\Hospital\\keyboard.cs [Design]",
+              "RelativeToolTip": "Hospital\\keyboard.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-17T22:28:04.461Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Form6.cs",
+              "DocumentMoniker": "C:\\Users\\chris\\OneDrive - University of Salford\\HCI\\Medical app\\Hospital - Copy\\Hospital\\Form6.cs",
+              "RelativeDocumentMoniker": "Hospital\\Form6.cs",
+              "ToolTip": "C:\\Users\\chris\\OneDrive - University of Salford\\HCI\\Medical app\\Hospital - Copy\\Hospital\\Form6.cs",
+              "RelativeToolTip": "Hospital\\Form6.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAWwCgAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-17T22:15:14.438Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Form6.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\chris\\OneDrive - University of Salford\\HCI\\Medical app\\Hospital - Copy\\Hospital\\Form6.cs",
+              "RelativeDocumentMoniker": "Hospital\\Form6.cs",
+              "ToolTip": "C:\\Users\\chris\\OneDrive - University of Salford\\HCI\\Medical app\\Hospital - Copy\\Hospital\\Form6.cs [Design]",
+              "RelativeToolTip": "Hospital\\Form6.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-17T22:13:29.032Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Hospital",
+              "DocumentMoniker": "C:\\Users\\chris\\OneDrive - University of Salford\\HCI\\Medical app\\Hospital - Copy\\Hospital\\Hospital.csproj",
+              "RelativeDocumentMoniker": "Hospital\\Hospital.csproj",
+              "ToolTip": "C:\\Users\\chris\\OneDrive - University of Salford\\HCI\\Medical app\\Hospital - Copy\\Hospital\\Hospital.csproj",
+              "RelativeToolTip": "Hospital\\Hospital.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2024-11-13T23:14:15.833Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\chris\\OneDrive - University of Salford\\HCI\\Medical app\\Hospital - Copy\\Hospital\\Form1.cs",
+              "RelativeDocumentMoniker": "Hospital\\Form1.cs",
+              "ToolTip": "C:\\Users\\chris\\OneDrive - University of Salford\\HCI\\Medical app\\Hospital - Copy\\Hospital\\Form1.cs [Design]",
+              "RelativeToolTip": "Hospital\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-13T21:01:21.023Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\chris\\OneDrive - University of Salford\\HCI\\Medical app\\Hospital - Copy\\Hospital\\Form1.cs",
+              "RelativeDocumentMoniker": "Hospital\\Form1.cs",
+              "ToolTip": "C:\\Users\\chris\\OneDrive - University of Salford\\HCI\\Medical app\\Hospital - Copy\\Hospital\\Form1.cs",
+              "RelativeToolTip": "Hospital\\Form1.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAACEAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-13T21:04:02.824Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form2.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\chris\\OneDrive - University of Salford\\HCI\\Medical app\\Hospital - Copy\\Hospital\\Form2.cs",
+              "RelativeDocumentMoniker": "Hospital\\Form2.cs",
+              "ToolTip": "C:\\Users\\chris\\OneDrive - University of Salford\\HCI\\Medical app\\Hospital - Copy\\Hospital\\Form2.cs [Design]",
+              "RelativeToolTip": "Hospital\\Form2.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-13T22:38:25.693Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Form2.cs",
+              "DocumentMoniker": "C:\\Users\\chris\\OneDrive - University of Salford\\HCI\\Medical app\\Hospital - Copy\\Hospital\\Form2.cs",
+              "RelativeDocumentMoniker": "Hospital\\Form2.cs",
+              "ToolTip": "C:\\Users\\chris\\OneDrive - University of Salford\\HCI\\Medical app\\Hospital - Copy\\Hospital\\Form2.cs",
+              "RelativeToolTip": "Hospital\\Form2.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAASwCUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-13T22:38:37.534Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Form3.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\chris\\OneDrive - University of Salford\\HCI\\Medical app\\Hospital - Copy\\Hospital\\Form3.cs",
+              "RelativeDocumentMoniker": "Hospital\\Form3.cs",
+              "ToolTip": "C:\\Users\\chris\\OneDrive - University of Salford\\HCI\\Medical app\\Hospital - Copy\\Hospital\\Form3.cs [Design]",
+              "RelativeToolTip": "Hospital\\Form3.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-13T21:05:35.414Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Form3.cs",
+              "DocumentMoniker": "C:\\Users\\chris\\OneDrive - University of Salford\\HCI\\Medical app\\Hospital - Copy\\Hospital\\Form3.cs",
+              "RelativeDocumentMoniker": "Hospital\\Form3.cs",
+              "ToolTip": "C:\\Users\\chris\\OneDrive - University of Salford\\HCI\\Medical app\\Hospital - Copy\\Hospital\\Form3.cs",
+              "RelativeToolTip": "Hospital\\Form3.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-13T21:41:13.465Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Form4.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\chris\\OneDrive - University of Salford\\HCI\\Medical app\\Hospital - Copy\\Hospital\\Form4.cs",
+              "RelativeDocumentMoniker": "Hospital\\Form4.cs",
+              "ToolTip": "C:\\Users\\chris\\OneDrive - University of Salford\\HCI\\Medical app\\Hospital - Copy\\Hospital\\Form4.cs [Design]",
+              "RelativeToolTip": "Hospital\\Form4.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-13T21:22:57.081Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Form4.cs",
+              "DocumentMoniker": "C:\\Users\\chris\\OneDrive - University of Salford\\HCI\\Medical app\\Hospital - Copy\\Hospital\\Form4.cs",
+              "RelativeDocumentMoniker": "Hospital\\Form4.cs",
+              "ToolTip": "C:\\Users\\chris\\OneDrive - University of Salford\\HCI\\Medical app\\Hospital - Copy\\Hospital\\Form4.cs",
+              "RelativeToolTip": "Hospital\\Form4.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-13T21:48:08.5Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Form5.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\chris\\OneDrive - University of Salford\\HCI\\Medical app\\Hospital - Copy\\Hospital\\Form5.cs",
+              "RelativeDocumentMoniker": "Hospital\\Form5.cs",
+              "ToolTip": "C:\\Users\\chris\\OneDrive - University of Salford\\HCI\\Medical app\\Hospital - Copy\\Hospital\\Form5.cs [Design]",
+              "RelativeToolTip": "Hospital\\Form5.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-13T21:48:21.752Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Form5.cs",
+              "DocumentMoniker": "C:\\Users\\chris\\OneDrive - University of Salford\\HCI\\Medical app\\Hospital - Copy\\Hospital\\Form5.cs",
+              "RelativeDocumentMoniker": "Hospital\\Form5.cs",
+              "ToolTip": "C:\\Users\\chris\\OneDrive - University of Salford\\HCI\\Medical app\\Hospital - Copy\\Hospital\\Form5.cs",
+              "RelativeToolTip": "Hospital\\Form5.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-15T14:26:10.643Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
